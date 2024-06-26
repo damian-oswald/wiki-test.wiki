@@ -2,7 +2,7 @@ Welcome to my very first GitHub wiki!
 
 # What is this wiki for?
 
-This wiki exists soley to test the wiki-functionality of GitHub.
+This wiki has been created exclusively for the purpose of thoroughly testing and exploring the various functionalities and features that GitHub's wiki platform offers.
 
 # What can I do in a GitHub Wiki?
 
