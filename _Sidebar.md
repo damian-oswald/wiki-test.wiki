@@ -1,2 +1,0 @@
-- [An external link to my website](https://damianoswald.com)
-- [A link to another website](https://google.com)
