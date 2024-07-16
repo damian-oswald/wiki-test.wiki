@@ -1,1 +1,1 @@
-This is a demo-wiki. It doesn't contain any useful information at all.
+❤️ This is a demo-wiki. It doesn't contain any useful information at all.
